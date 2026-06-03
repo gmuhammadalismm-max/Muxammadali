@@ -1,0 +1,8 @@
+{
+  "name": "Muxammadali - AI & Kiberxavfsizlik",
+  "description": "Muxammadali Gulmurodovning sun'iy intellekt va kiberxavfsizlik bo'yicha interaktiv portfeli, jonli xavf xaritasi (Cyber Threat Map), AI va SEO tahlilchi hamda AI maslahatchi bot bilan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
